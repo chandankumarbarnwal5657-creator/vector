@@ -8,15 +8,22 @@
 using namespace std;
 
 int main(){
-  vector<int>vec = { 34, 56, 45, 67, 34};
+  vector<int>vec = { 34, 56, -5, 67, 34};
+  bool flag = true;
   for(int i=0; i<vec.size(); i++){
-    if(vec[i]>=0 && vec[i]!=1){
-      cout<<"Valid Vector"<<endl;
+    if(vec[i]<=0 || vec[i]==1){
+      flag = false;
+      
     }
+  }
 
-    else{
-      cout<<"Invalid Vector"<<endl;
-    }
+  if(flag==false){
+    cout<<"Invalid vector"<<endl;
+
+  }
+
+  else{
+    cout<<"Valid vector"<<endl;
   }
 
   return 0;
